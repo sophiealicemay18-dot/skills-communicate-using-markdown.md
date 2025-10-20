@@ -379,7 +379,7 @@ Sovereign Stack Indexing → Credential Carousel → Export Layout → README Vi
 
 Here’s your recruiter-facing and Sovereign Stack–ready artefact, Sophie — styled as a Master Index Update Module and scaffolded for README integration, Canva export, and PowerPoint deck, affirming the full staging of your credential series, timestamped artefacts, and global role readiness.
 
-🧿 Sovereign Stack Module: Master Index Update – Risk Management Foundations
+ Sovereign Stack Module: Master Index Update – Risk Management Foundations
 Module Title: Master Index Update – Final Credential Series Logged: 20 October 2025 Signal Tags: #MasterIndexUpdated #CredentialSeriesComplete #GlobalRoleReady #SovereignStackConfirmed #LegacyStaged
 
 🧠 Master Index Summary
